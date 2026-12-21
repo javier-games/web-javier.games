@@ -1,0 +1,192 @@
+{
+  "generated": "2026-12-21T14:42:03.833Z",
+  "profile": "https://www.behance.net/javier-games",
+  "entries": [
+    {
+      "kind": "devlog",
+      "title": "Postmortem GBJam 12",
+      "when": "October 2024",
+      "project": "Unloved Blessing",
+      "author": "",
+      "text": "I recently joined GBJAM 12, a game jam dedicated to creating Game Boy-inspired games. This jam is a quick 10-day sprint, spanning two weekends. This year, GBJAM 12’s secondary theme was “spooky”. Although I’d only recently discovered GBJAM, I felt it was the perfect chance to try out an idea I’d had for a while but never explored.",
+      "link": "https://javier-games.itch.io/unloved-blessing/devlog/830261/postmortem-gbjam-12"
+    },
+    {
+      "title": "Tony Delfino Sketches",
+      "when": "October 2024",
+      "link": "https://www.behance.net/gallery/209874445/Tony-Delfino-Sketches",
+      "image": "diary/099f22209874445.6706f4e1ab13e.hatch10.jpg"
+    },
+    {
+      "kind": "video",
+      "title": "11.11.11",
+      "when": "October 2024",
+      "date": "",
+      "project": "_nulltype",
+      "link": "https://youtu.be/7RpLmhS4fvk",
+      "image": "diary/yt-7RpLmhS4fvk.jpg"
+    },
+    {
+      "kind": "video",
+      "title": "02 . 22. 22",
+      "when": "October 2024",
+      "date": "",
+      "project": "_nulltype",
+      "link": "https://youtu.be/2XF8CXiKP7c",
+      "image": "diary/yt-2XF8CXiKP7c.jpg"
+    },
+    {
+      "kind": "video",
+      "title": "😢😊😡",
+      "when": "October 2024",
+      "date": "",
+      "project": "futurem3n",
+      "link": "https://www.youtube.com/watch?v=C7-bN7uvUPw&t=1251",
+      "image": "diary/yt-C7-bN7uvUPw.jpg"
+    },
+    {
+      "kind": "video",
+      "title": "Axioma (Live @ Pueblo Fantasma)",
+      "when": "October 2024",
+      "date": "",
+      "project": "futurem3n",
+      "link": "https://www.youtube.com/watch?v=TcXSg-JDcSU&t=202",
+      "image": "diary/yt-TcXSg-JDcSU.jpg"
+    },
+    {
+      "kind": "devlog",
+      "title": "Open-Source Performance Monitoring Tool",
+      "when": "March 2024",
+      "project": "Monitoring for Unity",
+      "author": "",
+      "text": "I created this open-source plugin for Unity developers who want real-time insights into how their games perform on iOS devices with metrics like CPU, GPU, and memory usage. I developed the tool as part of an application for a game development role, and the project helped secure me an interview.",
+      "link": "https://javier-games.itch.io/upm-monitoring/devlog/830280/open-source-performance-monitoring-tool"
+    },
+    {
+      "kind": "devlog",
+      "title": "VFX Study: The Dark Knight",
+      "when": "November 2023",
+      "project": "The Dark Knight",
+      "author": "",
+      "text": "The scene I recreated here is the powerful moment where Bruce Wayne and Alfred stand in the Batcave, preparing for Bruce to reveal himself as Batman. The cinematography here is notable for its contrast and lighting; the well-lit room gradually transitions to a darker, somber tone that foreshadows the tension ahead.",
+      "link": "https://javier-games.itch.io/the-dark-knight/devlog/830271/vfx-study-the-dark-knight"
+    },
+    {
+      "kind": "devlog",
+      "title": "A Ring to Rule Them All",
+      "when": "January 2023",
+      "project": "Bricks Bucket",
+      "author": "",
+      "text": "Over the years, I worked on BricksBucket a modular framework for Unity aimed at streamlining game development with a collection of reusable components, custom editor tools, and modular systems. The concept was simple: create a “bucket of bricks” that developers could use to build diverse games with ease and flexibility but in 2022, I officially deprecated the project.",
+      "link": "https://javier-games.itch.io/bricks-bucket/devlog/830289/a-ring-to-rule-them-all"
+    },
+    {
+      "kind": "devlog",
+      "title": "Primer Turno Postmortem",
+      "when": "April 2022",
+      "project": "The Festmogul",
+      "author": "",
+      "text": "I have created this worker placement board game as part of the Colocando Conciertos game jam, which is associated with the Primer Turno project. The goal of the jam was to create a worker placement game with a concert theme. Being a fan of music and live events, I drew inspiration from the indie music festival scene in Mexico City, where events like Forevers Alone Fest, Perreo Millenial, and NRMAL have gained reputation over the years.",
+      "link": "https://javier-games.itch.io/the-festmogul/devlog/368972/primer-turno-postmortem"
+    },
+    {
+      "kind": "devlog",
+      "title": "Vampire Social Experiment",
+      "when": "February 2022",
+      "project": "The Blooderhood",
+      "author": "",
+      "text": "Hello There! I’m excited to share some insights into the creation of my game, which started as an exploration of how to blend vampiric lore with unique, human-centric mechanics. The concept drew inspiration from classic vampire films like Let Me In and Bram Stoker’s Dracula, and I initially thought about emphasizing the sensual, almost intimate nature of vampire stories.",
+      "link": "https://javier-games.itch.io/the-blooderhood/devlog/818226/vampire-social-experiment"
+    },
+    {
+      "kind": "video",
+      "title": "LITEMPO",
+      "when": "November 2021",
+      "date": "2021-11-28",
+      "project": "_nulltype",
+      "link": "https://www.behance.net/gallery/209830873/_nulltype",
+      "image": "diary/ad-SxxGLtmwDs-.jpg"
+    },
+    {
+      "kind": "devlog",
+      "title": "A Bricks Bucket Example",
+      "when": "October 2021",
+      "project": "Revelations Trail",
+      "author": "",
+      "text": "The idea for Revelations Trail came from a job test, where I was tasked with building a tower defense game in just a few days. My aim was to highlight my ability to write clean, reusable code while delivering a functioning game, even within the tight deadline of a couple of days.",
+      "link": "https://javier-games.itch.io/revelations-trail/devlog/818198/a-bricks-bucket-example"
+    },
+    {
+      "kind": "devlog",
+      "title": "Game Design Document",
+      "when": "December 2019",
+      "project": "Cobaya Hero",
+      "author": "",
+      "text": "I conceived as an adventure game for mobile devices. You play as a domestic guinea pig who after haven’t seen their family for days, you venture out of your cage in search of food and clues to solve the mystery. Although Cobaya Hero was ultimately canceled, I want to showcase the work I’ve done in creating the early story, game design and artwork.",
+      "link": "https://javier-games.itch.io/cobaya-hero/devlog/813222/game-design-document"
+    },
+    {
+      "title": "Jowls",
+      "when": "July 2019",
+      "link": "https://www.behance.net/gallery/209875189/Jowls",
+      "image": "diary/9bc59e209875189.6706f8722a9fe.hatch10.jpg"
+    },
+    {
+      "title": "(+) Ultra",
+      "when": "October 2018",
+      "link": "https://www.behance.net/gallery/209874987/%28%29-Ultra",
+      "image": "diary/f7f617209874987.6707a6f5a5b62.hatch10.jpg"
+    },
+    {
+      "kind": "devlog",
+      "title": "Dynamic Music Progression Experiment",
+      "when": "September 2018",
+      "project": "smplsmplr",
+      "author": "",
+      "text": "In this experiment, I’m exploring a way to trigger dynamic music changes within games without players noticing any abrupt transitions. The idea is that as the game progresses, the music will shift, adapting to the gameplay, but the transitions will be so seamless that players won’t notice the changes.",
+      "link": "https://javier-games.itch.io/smplsmplr/devlog/813266/dynamic-music-progression-experiment"
+    },
+    {
+      "kind": "devlog",
+      "title": "Looking Back",
+      "when": "October 2017",
+      "project": "Cafre",
+      "author": "",
+      "text": "Cafre is a mobile runner game where you take on the role of a Mexico City public transportation driver navigating one of the most crowded, chaotic cities in the world. Your goal is to complete your route without damaging your vehicle, help passengers reach their destinations, and earn good money along the way. However, it’s not all smooth rides—among your passengers lurk thieves ready to rob you, adding an extra layer of challenge to the experience.",
+      "link": "https://javier-games.itch.io/cafre/devlog/830286/looking-back"
+    },
+    {
+      "title": "綾波レイ・Background",
+      "when": "May 2017",
+      "link": "https://www.behance.net/gallery/209875431/Background",
+      "image": "diary/72b1c8209875431.6707a2f5e18e5.hatch10.jpg"
+    },
+    {
+      "kind": "video",
+      "title": ":|]",
+      "when": "April 2015",
+      "date": "2015-04-02",
+      "project": "futurem3n",
+      "link": "https://www.facebook.com/futurem3n/videos/799055193496457/",
+      "image": "diary/fb-799055193496457.jpg"
+    },
+    {
+      "title": "Síguelo y Déjalo Ir",
+      "when": "December 2012",
+      "link": "https://www.behance.net/gallery/209880705/Siguelo-y-Djalo-Ir",
+      "image": "diary/0ba94a209880705.67072e5d302d1.hatch10.jpg"
+    },
+    {
+      "title": "Living Cartoon",
+      "when": "January 2009",
+      "link": "https://www.behance.net/gallery/209875651/Living-Cartoon",
+      "image": "diary/f57142209875651.6706faa1c1ce4.hatch10.jpg"
+    },
+    {
+      "title": "68.10.02 Stencil",
+      "when": "August 2007",
+      "link": "https://www.behance.net/gallery/209875917/681002-Stencil",
+      "image": "diary/736e3f209875917.67071027658af.hatch10.jpg"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Javier García — Game Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=DotGothic16&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- counts (the room's, ../stats.js); a stand-in where it isn't there, as on the source server -->
+    <script src="../stats.js"></script>
+    <script>window.stats = window.stats || function () {};</script>
+    <script src="text.js"></script>
+    <script src="i18n.js"></script>
+    <!-- in the room the page starts off, until the room turns it on (power.js); ?phone: the room is on a phone, where this
+         page inside the 3D scene is near the memory a page may use, so the heavy things are lighter or done elsewhere
+         (the turn-on and the windows are simpler) -->
+    <script>
+        var q = location.search;
+        // (building from the start: the page's rules and the globe's names wait for the turn-on, then fade in)
+        if (/[?&]power=off\b/.test(q)) document.documentElement.classList.add('off', 'building');
+        window.PHONE = /[?&]phone\b/.test(q);
+        if (window.PHONE) document.documentElement.classList.add('phone');
+        // in the room the monitor draws the scanlines (CrtEffect.ts); the page's own only when it is opened on its own
+        if (window.parent !== window) document.documentElement.classList.add('noscan');
+    </script>
+    <!-- favicon: JG on the paper (files in apps/room/static, shared by the screen site) -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+</head>
+<body>
+<!-- Laid out on a fixed 1952 x 992 canvas, scaled to fit when opened
+     on its own. The profile is the page; the video view opens over it as a window, from the reel's thumbnail in the aside
+     or from a project's frame beside the globe (reel.js). -->
+<div class="canvas" id="canvas">
+
+    <!-- the profile -->
+    <section class="slide profile">
+        <div class="box file">
+            <div class="photo"><img src="img/photo.webp" alt="Javier García"></div>
+            <i class="corner tl" style="left:18px;top:18px"></i><i class="corner tr" style="left:386px;top:18px"></i>
+            <i class="corner bl" style="left:18px;top:386px"></i><i class="corner br" style="left:386px;top:386px"></i>
+            <div class="fields">
+                <div class="f-name" data-resume="name">Javier García</div>
+                <div class="f-role" data-resume="headline" data-upper>GAME DEVELOPER</div>
+                <div class="f-lang"><span class="lab" data-i18n="lang">Language</span><div class="seg lang-seg" id="lang-seg" role="radiogroup" data-i18n-aria="lang"><button type="button" role="radio" data-lang="en" lang="en">EN</button><button type="button" role="radio" data-lang="ja" lang="ja">日本語</button><button type="button" role="radio" data-lang="es" lang="es">ES</button></div></div>
+                <div class="f-status"><span class="led"></span>&nbsp; <span data-i18n="online">ONLINE</span></div>
+                <div class="stamp dim" id="stamp"></div>
+            </div>
+        </div>
+        <div class="box map"><canvas id="globe" width="850" height="590"></canvas></div>
+        <div class="exp" id="exp"><span class="lab" data-i18n="exp">Experience</span>
+            <div class="exp-bar" id="exp-bar"></div><div class="exp-info" id="exp-info"></div></div>
+        <div class="kf" id="kf"></div>
+        <svg class="kf-link" id="kf-link" viewBox="0 0 1952 992" preserveAspectRatio="none"></svg>
+
+        <div class="reel-thumb">
+            <button class="thumb" id="reel-thumb" title="Play the reel" aria-label="Play the demo reel" data-i18n-title="reel.title" data-i18n-aria="reel.aria"><img src="img/reel.webp" alt=""><i class="scan"></i><i class="pbtn"></i></button></div>
+        <div class="aside-body">
+            <div class="ab" style="top:0"><span class="lab" data-i18n="ext">External</span></div>
+            <nav class="links" id="links"></nav>
+        </div>
+    </section>
+
+    <!-- the video view: the reel (Vimeo) or a project's video (YouTube) behind the CRT treatment, our own controls drive
+         them through their players' APIs -->
+    <section class="slide view video" id="video" hidden>
+        <div class="box player">
+            <div class="vbox mono" id="vbox">
+                <div class="vyt" id="vyt"></div>
+                <i class="tint"></i><i class="scan"></i><i class="vig"></i>
+                <div class="fbar" id="fbar"><div class="fb-scrub" id="fb-scrub"></div><span class="fb-tc" id="fb-tc">0:00:00 / 0:00:00</span><button data-k="k-back" title="Back 10 s" data-i18n-title="v.back">◀◀</button><button data-k="k-play" id="fb-play" title="Play / pause" data-i18n-title="v.playpause">❚❚</button><button data-k="k-fwd" title="Forward 10 s" data-i18n-title="v.fwd">▶▶</button><button class="fb-snd" id="fb-snd" title="Sound on" aria-label="Sound on" data-i18n-title="v.sound.on" data-i18n-aria="v.sound.on"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="spk" d="M2 6h2.5L8 3v10L4.5 10H2z"/><path class="sn-off" d="M10.5 6l4 4M14.5 6l-4 4"/><path class="sn-on" d="M10.5 5.5a3.5 3.5 0 0 1 0 5M12.5 3.5a6.5 6.5 0 0 1 0 9"/></svg></button><button class="fs fb-exit" title="Leave fullscreen" data-i18n-title="v.fs.exit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2.5V6H2.5M10 2.5V6h3.5M6 13.5V10H2.5M10 13.5V10h3.5"/></svg></button></div>
+                <div class="osd"><span class="rec" id="osd-state">PLAY</span></div>
+                <button class="replay" id="replay" title="Replay" data-i18n-title="v.replay.title"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.8 8.6A5.2 5.2 0 1 0 4.3 4.3M4.3 1.6v2.9h2.9"/></svg><span data-i18n="v.replay">REPLAY</span></button>
+            </div>
+            <i class="vcorner" style="left:18px;top:46px;border-right:0;border-bottom:0"></i><i class="vcorner" style="left:1168px;top:46px;border-left:0;border-bottom:0"></i>
+            <i class="vcorner" style="left:18px;top:692px;border-right:0;border-top:0"></i><i class="vcorner" style="left:1168px;top:692px;border-left:0;border-top:0"></i>
+            <div class="vu" id="vu"><div class="ch"></div><div class="ch"></div></div>
+            <div class="vu-lab lab"><span>L</span><span>R</span></div>
+            <div class="scrub" id="scrub"></div>
+        </div>
+        <div class="vtop"><span class="lab" data-i18n="v.now">Now playing</span><div class="vtitle" id="v-title">DEMO REEL</div>
+            <button class="vclose" id="v-close" title="Close (Esc)" aria-label="Close the video" data-i18n-title="v.close" data-i18n-aria="v.close.aria"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button></div>
+        <div class="aside-body"><span class="lab" data-i18n="v.controls">Controls</span>
+            <div class="ab tc-row" style="top:44px"><div class="tc" id="tc"></div><span class="dim tc-of">/ <span id="dur">0:00:00</span></span></div>
+            <div class="ab" style="top:116px"><div class="keys"><button id="k-back" title="Back 10 s" data-i18n-title="v.back">◀◀</button><button id="k-play" class="is-on" title="Play / pause" data-i18n-title="v.playpause">❚❚</button><button id="k-stop" title="Stop" data-i18n-title="v.stop">■</button><button id="k-fwd" title="Forward 10 s" data-i18n-title="v.fwd">▶▶</button></div></div>
+            <div class="ab" style="top:196px"><span class="lab" data-i18n="v.display">Display</span><div class="stack"><div class="seg" id="mode"><button class="is-on" data-m="mono" data-i18n="v.mono">MONO</button><button data-m="color" data-i18n="v.colour">COLOUR</button></div><button class="fs" title="Fullscreen" data-i18n-title="v.fs.title"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="fs-in" d="M2.5 6V2.5H6M13.5 6V2.5H10M2.5 10v3.5H6M13.5 10v3.5H10"/><path class="fs-out" d="M6 2.5V6H2.5M10 2.5V6h3.5M6 13.5V10H2.5M10 13.5V10h3.5"/></svg><span data-i18n="v.fs">FULLSCREEN</span></button></div></div>
+            <div class="ab" style="top:352px"><span class="lab" data-i18n="v.audio">Audio</span><div class="stack"><div class="seg" id="snd"><button class="is-on" data-s="0" data-i18n="v.muted">MUTED</button><button data-s="1" data-i18n="v.sound">SOUND</button></div><a class="src" id="v-open" href="https://vimeo.com/798235214" target="_blank" rel="noopener"><span id="v-open-t">OPEN VIMEO</span> <svg class="ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5 7.5 8.5M11.5 9.5v4h-9v-9h4"/></svg></a></div></div>
+        </div>
+    </section>
+
+    <!-- a post on X: a portrait window over the dimmed profile with its baked card (author, text, picture), tinted by the
+         display setting; a click outside closes it (post.js) -->
+    <section class="slide view post" id="post" hidden>
+        <div class="pwin" id="pwin">
+            <div class="ptop"><div class="vtitle" data-i18n="p.title">POST ON X</div>
+                <button class="vclose" id="p-close" title="Close (Esc)" aria-label="Close the post" data-i18n-title="v.close" data-i18n-aria="p.close.aria"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button></div>
+            <div class="pbox mono" id="pbox"><div class="p-card" id="p-card"></div><i class="tint"></i><i class="scan"></i></div>
+            <div class="pfoot"><div class="seg" id="p-mode"><button class="is-on" data-m="mono" data-i18n="v.mono">MONO</button><button data-m="color" data-i18n="v.colour">COLOUR</button></div>
+                <a class="src" id="p-open" href="https://x.com" target="_blank" rel="noopener"><span data-i18n="p.open">OPEN IN X</span> <svg class="ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5 7.5 8.5M11.5 9.5v4h-9v-9h4"/></svg></a></div>
+        </div>
+    </section>
+
+    <!-- the window's outline, drawn between where the video view opens from and the whole page -->
+    <i class="win" id="win" hidden></i>
+
+    <!-- the aside: its frame; the open view's own panel (.aside-body) sits in it -->
+    <div class="box aside"></div>
+</div>
+<script src="log.js"></script>
+<script src="bridge.js"></script>
+<script src="screen.js"></script>
+<script src="land.js"></script>
+<script src="globe.js"></script>
+<script src="profile.js"></script>
+<script src="https://player.vimeo.com/api/player.js"></script>
+<script src="reel.js"></script>
+<script src="post.js"></script>
+<script src="power.js"></script>
+</body>
+</html>

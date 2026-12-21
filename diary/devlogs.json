@@ -1,0 +1,79 @@
+{
+  "https://javier-games.itch.io/unloved-blessing/devlog/830261/postmortem-gbjam-12": {
+    "title": "Postmortem GBJam 12",
+    "date": "2024-10-14",
+    "author": "",
+    "text": "I recently joined GBJAM 12, a game jam dedicated to creating Game Boy-inspired games. This jam is a quick 10-day sprint, spanning two weekends. This year, GBJAM 12’s secondary theme was “spooky”. Although I’d only recently discovered GBJAM, I felt it was the perfect chance to try out an idea I’d had for a while but never explored.",
+    "project": "Unloved Blessing"
+  },
+  "https://javier-games.itch.io/unloved-blessing/devlog/804468/composing-for-unloved-blessing": {
+    "title": "Composing for Unloved Blessing",
+    "date": "2024-09-25",
+    "author": "akari-momose",
+    "text": "Hi everyone, Akari here! I’m really excited to share my experience of composing the music for Unloved Blessing. This was my very first time creating music for a video game, so it was both challenging and rewarding.",
+    "project": "Unloved Blessing"
+  },
+  "https://javier-games.itch.io/the-festmogul/devlog/368972/primer-turno-postmortem": {
+    "title": "Primer Turno Postmortem",
+    "date": "2022-04-01",
+    "author": "",
+    "text": "I have created this worker placement board game as part of the Colocando Conciertos game jam, which is associated with the Primer Turno project. The goal of the jam was to create a worker placement game with a concert theme. Being a fan of music and live events, I drew inspiration from the indie music festival scene in Mexico City, where events like Forevers Alone Fest, Perreo Millenial, and NRMAL have gained reputation over the years.",
+    "project": "The Festmogul"
+  },
+  "https://javier-games.itch.io/cafre/devlog/830286/looking-back": {
+    "title": "Looking Back",
+    "date": "2017-10-29",
+    "author": "",
+    "text": "Cafre is a mobile runner game where you take on the role of a Mexico City public transportation driver navigating one of the most crowded, chaotic cities in the world. Your goal is to complete your route without damaging your vehicle, help passengers reach their destinations, and earn good money along the way. However, it’s not all smooth rides—among your passengers lurk thieves ready to rob you, adding an extra layer of challenge to the experience.",
+    "project": "Cafre"
+  },
+  "https://javier-games.itch.io/upm-monitoring/devlog/830280/open-source-performance-monitoring-tool": {
+    "title": "Open-Source Performance Monitoring Tool",
+    "date": "2024-03-08",
+    "author": "",
+    "text": "I created this open-source plugin for Unity developers who want real-time insights into how their games perform on iOS devices with metrics like CPU, GPU, and memory usage. I developed the tool as part of an application for a game development role, and the project helped secure me an interview.",
+    "project": "Monitoring for Unity"
+  },
+  "https://javier-games.itch.io/bricks-bucket/devlog/830289/a-ring-to-rule-them-all": {
+    "title": "A Ring to Rule Them All",
+    "date": "2023-01-07",
+    "author": "",
+    "text": "Over the years, I worked on BricksBucket a modular framework for Unity aimed at streamlining game development with a collection of reusable components, custom editor tools, and modular systems. The concept was simple: create a “bucket of bricks” that developers could use to build diverse games with ease and flexibility but in 2022, I officially deprecated the project.",
+    "project": "Bricks Bucket"
+  },
+  "https://javier-games.itch.io/cobaya-hero/devlog/813222/game-design-document": {
+    "title": "Game Design Document",
+    "date": "2019-12-24",
+    "author": "",
+    "text": "I conceived as an adventure game for mobile devices. You play as a domestic guinea pig who after haven’t seen their family for days, you venture out of your cage in search of food and clues to solve the mystery. Although Cobaya Hero was ultimately canceled, I want to showcase the work I’ve done in creating the early story, game design and artwork.",
+    "project": "Cobaya Hero"
+  },
+  "https://javier-games.itch.io/the-blooderhood/devlog/818226/vampire-social-experiment": {
+    "title": "Vampire Social Experiment",
+    "date": "2022-02-03",
+    "author": "",
+    "text": "Hello There! I’m excited to share some insights into the creation of my game, which started as an exploration of how to blend vampiric lore with unique, human-centric mechanics. The concept drew inspiration from classic vampire films like Let Me In and Bram Stoker’s Dracula, and I initially thought about emphasizing the sensual, almost intimate nature of vampire stories.",
+    "project": "The Blooderhood"
+  },
+  "https://javier-games.itch.io/the-dark-knight/devlog/830271/vfx-study-the-dark-knight": {
+    "title": "VFX Study: The Dark Knight",
+    "date": "2023-11-09",
+    "author": "",
+    "text": "The scene I recreated here is the powerful moment where Bruce Wayne and Alfred stand in the Batcave, preparing for Bruce to reveal himself as Batman. The cinematography here is notable for its contrast and lighting; the well-lit room gradually transitions to a darker, somber tone that foreshadows the tension ahead.",
+    "project": "The Dark Knight"
+  },
+  "https://javier-games.itch.io/smplsmplr/devlog/813266/dynamic-music-progression-experiment": {
+    "title": "Dynamic Music Progression Experiment",
+    "date": "2018-09-16",
+    "author": "",
+    "text": "In this experiment, I’m exploring a way to trigger dynamic music changes within games without players noticing any abrupt transitions. The idea is that as the game progresses, the music will shift, adapting to the gameplay, but the transitions will be so seamless that players won’t notice the changes.",
+    "project": "smplsmplr"
+  },
+  "https://javier-games.itch.io/revelations-trail/devlog/818198/a-bricks-bucket-example": {
+    "title": "A Bricks Bucket Example",
+    "date": "2021-10-28",
+    "author": "",
+    "text": "The idea for Revelations Trail came from a job test, where I was tasked with building a tower defense game in just a few days. My aim was to highlight my ability to write clean, reusable code while delivering a functioning game, even within the tight deadline of a couple of days.",
+    "project": "Revelations Trail"
+  }
+}

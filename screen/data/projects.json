@@ -1,0 +1,134 @@
+{
+    "_about": "Projects per company. Each lists its frames: stills taken from its video (img/frames/, five per video, made with yt-dlp and ffmpeg). A YouTube link plays in the video view; an X link opens the post's preview, baked in \"post\" (author, date, text; its first frame stands for its picture) with a link to it on X. A YouTube video starts at its \"start\" (seconds), if it has one. An entry with \"phone\": true shows only on the phone site (m.javier.games), not on the monitor; its frame may be the video's own cover (named -00).",
+    "Limit Break": [
+        {
+            "title": "Puzzle Panic: limited test launch",
+            "url": "https://x.com/gabrielleydon/status/2044250826848539067",
+            "frames": [
+                "img/frames/lb1-56.webp"
+            ],
+            "post": {
+                "name": "Gabriel Leydon",
+                "handle": "gabrielleydon",
+                "date": "2026-04-15",
+                "text": "We\u2019ve officially launched a limited test of @limitbreak first mobile game: Puzzle Panic!\n\nNow live on iOS in New Zealand, Australia, and Singapore.",
+                "video": true
+            }
+        },
+        {
+            "title": "Puzzle Panic: Seonmi boss race (gameplay)",
+            "url": "https://www.youtube.com/watch?v=UOAau4W4PNQ",
+            "frames": [
+                "img/frames/lb3-475.webp"
+            ],
+            "start": 1258
+        },
+        {
+            "title": "Puzzle Panic: gameplay",
+            "url": "https://x.com/gabrielleydon/status/2044261634890448926",
+            "frames": [
+                "img/frames/lb4-06.webp"
+            ],
+            "post": {
+                "name": "Gabriel Leydon",
+                "handle": "gabrielleydon",
+                "date": "2026-04-15",
+                "text": "Here\u2019s a quick gameplay video from Puzzle Panic our first mobile game \ud83e\udd29",
+                "video": true
+            },
+            "phone": true
+        }
+    ],
+    "Cellid": [
+        {
+            "title": "Cellid, December 2024",
+            "url": "https://vimeo.com/1041606280",
+            "frames": [
+                "img/frames/ce2-29.webp"
+            ],
+            "phone": true
+        },
+        {
+            "title": "Payments with AR glasses",
+            "url": "https://www.youtube.com/watch?v=Wj7ih1U0btQ",
+            "frames": [
+                "img/frames/ce1-221.webp"
+            ],
+            "start": 87
+        }
+    ],
+    "Pretia Technologies": [
+        {
+            "title": "Pretia AR Cloud Platform",
+            "url": "https://www.youtube.com/watch?v=A2NPXsQ7e9U",
+            "frames": [
+                "img/frames/pr3-73.webp"
+            ],
+            "phone": true
+        },
+        {
+            "title": "Pretia AR introduction",
+            "url": "https://www.youtube.com/watch?v=jmOe2OlWQ3M",
+            "frames": [
+                "img/frames/pr4-37.webp"
+            ],
+            "phone": true
+        },
+        {
+            "title": "Meta Assist: AR remote support",
+            "url": "https://www.youtube.com/watch?v=ELC7Moo5lEQ",
+            "frames": [
+                "img/frames/pr2-17.webp"
+            ],
+            "start": 10
+        },
+        {
+            "title": "Pretia 3D Scanner app",
+            "url": "https://www.youtube.com/watch?v=DjTPSrVFx3c",
+            "frames": [
+                "img/frames/pr1-93.webp"
+            ]
+        }
+    ],
+    "Fundación Capital": [
+        {
+            "title": "LISTA 4.0",
+            "url": "https://www.youtube.com/watch?v=gLGQ_bTs7sA",
+            "frames": [
+                "img/frames/fc2-162.webp"
+            ]
+        },
+        {
+            "title": "LISTA 2022",
+            "url": "https://www.youtube.com/watch?v=W1kXGOcAgSY",
+            "frames": [
+                "img/frames/fc1-28.webp"
+            ]
+        }
+    ],
+    "Ncite": [
+        {
+            "title": "Vikidz",
+            "url": "https://www.youtube.com/watch?v=7WdIxJnSFf0",
+            "frames": [
+                "img/frames/nc1-153.webp"
+            ]
+        },
+        {
+            "title": "LUDI 2: minigame highlights",
+            "url": "https://www.youtube.com/watch?v=8eV7o80uHxs",
+            "frames": [
+                "img/frames/nc3-155.webp"
+            ],
+            "phone": true
+        },
+        {
+            "title": "LUDI: minigame highlights",
+            "url": "https://www.youtube.com/watch?v=wx4nXFVIoP0",
+            "frames": [
+                "img/frames/nc2-43.webp"
+            ],
+            "phone": true
+        }
+    ]
+}
